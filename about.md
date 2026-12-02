@@ -52,7 +52,7 @@ Innovative Ph.D. scientist, R&D executive, and NC State I-Corps graduate with ex
 * <b>Infectious Disease & Biosecurity:</b> Deep technical expertise and regulatory foundation in virology, immunology, host-pathogen interaction, and companion diagnostics. Leverages extensive experience navigating human health R&D ecosystems - across academia, research institutes, biotechs and pharma – also applicable to advancing high-impact solutions in animal health. Offers informed perspectives on the use of preclinical in vivo models of animal or human diseases.
 * <b>Regulated Biomanufacturing & Quality Control:</b> Application of cGMP scaling, process engineering, manufacturing systems, and quality control to ensure compliance with and navigation of complex FDA/global regulatory pathways.
 * <b>Cross-Stakeholder Governance:</b> Experienced in leading complex, global matrix teams that may include diverse external partners. Effective at facilitating seamless communication between corporate executives, academic faculty, and government regulators.
-
+<hr>
 ### Experience
 Mountaineer Bio has experience supporting innovative biotech’s, academic
 institutions, catalyzers, and non-profit multi-industry entities such as
