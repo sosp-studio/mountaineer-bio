@@ -11,9 +11,9 @@ layout: default
 
 ### Selected Recent Publications 
 
-* <b>Demarest, J. F.</b>, Draghia-Akli, R., Cihlar, T., Bradley, K., Young, J. A. T., Chandra, R., ... & Pottage, J. C., Jr.; INTREPID Alliance. (2025). Antiviral target compound profile for pandemic preparedness. <i>Nature Reviews Drug Discovery</i>, 24, 151-152.<a href="https://doi.org/10.1038/s41573-024-01102-3" target="_blank">https://doi.org/10.1038/s41573-024-01102-3</a>.
+* <b>Demarest, J. F.</b>, Draghia-Akli, R., Cihlar, T., Bradley, K., Young, J. A. T., Chandra, R., ... & Pottage, J. C., Jr.; INTREPID Alliance. (2025). Antiviral target compound profile for pandemic preparedness. <i>Nature Reviews Drug Discovery</i>, 24, 151-152. <a href="https://doi.org/10.1038/s41573-024-01102-3" target="_blank">https://doi.org/10.1038/s41573-024-01102-3</a>.
 
-* Lanier, E.R., Mackman, R.L., Ruggiero, L., <b>Demarest, J.F.</b>, Pottage, Jr, J.C. and the INTREPID Alliance Scientific Working Group. (2025). Small molecule direct-acting antivirals for treatment of mpox. <i>Antiviral Research</i>, 243, 106285.<a href="https://doi.org/10.1016/j.antiviral.2025.106285" target="_blank">https://doi.org/10.1016/j.antiviral.2025.106285</a>.
+* Lanier, E.R., Mackman, R.L., Ruggiero, L., <b>Demarest, J.F.</b>, Pottage, Jr, J.C. and the INTREPID Alliance Scientific Working Group. (2025). Small molecule direct-acting antivirals for treatment of mpox. <i>Antiviral Research</i>, 243, 106285. <a href="https://doi.org/10.1016/j.antiviral.2025.106285" target="_blank">https://doi.org/10.1016/j.antiviral.2025.106285</a>.
 
 * Van Loock, M., Nilsson, T., <b>Demarest, J.F.</b>, Tellinghuisen, T., and Draghia-Akli, R. (2026). <i>In Vitro and In Vivo</i> Model Systems for Orthoflavivirus Antiviral Therapeutics: Current Landscape and Strategic Considerations. <i>Journal of Virology</i> (Manuscript accepted for publication).
 
