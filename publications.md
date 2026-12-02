@@ -6,6 +6,10 @@ layout: default
 li p{text-align:left;}
 #heady {
     background-image: linear-gradient(rgba(195, 220, 240, 0.90), rgba(195, 220, 240, 0.78)), url(../images/mnt-2.jpg);
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    border-top: 0.5em solid #222;
 }
 </style>
 
