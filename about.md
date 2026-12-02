@@ -2,6 +2,13 @@
 layout: default 
 ---
 
+<style>
+#heady {
+    background-image: linear-gradient(rgba(195, 220, 240, 0.78), rgba(195, 220, 240, 0.78)), url(../images/mnt-5.jpg);
+}
+</style>
+
+
 [Home](index.html){: .btn}
 [About](about.html){: .btn.current}
 [Publications](publications.html){: .btn}
