@@ -9,7 +9,7 @@ layout: default
 
 ## About
 
-Mountaineer Bio is an independent consulting firm providing specialist services in pharma R&D space. It was founded by Jim Demarest.
+Mountaineer Bio is an independent consulting firm founded by Jim Demarest, PhD, providing specialist services in the pharmaceutical R&D sector.
 
 ![jim demarest](assets/images/jim-demarest.jpg){: .bio}
 <br>
@@ -28,24 +28,32 @@ Duke New Ventures
 
 **Adjunct Faculty**
 <br>
-Duke University Medical Center, Department of Immunology
+University of North Carolina at Greensboro, Department of Biology (2025-Present)
 <br>
-High Point University, Department of Biology
-
-With extensive experience in pharma/biotech, Jim brings strategic translational approaches that break down silos to advance drug discovery and development to commercialization. His career trajectory took him from NIH (Dr. Anthony Fauci’s laboratory) to Duke University, to GlaxoWellcome/GSK, ViiV Healthcare, AbbVie Immunology, and consultancies. Jim was a founding member of the scientific and medical organization at ViiV Healthcare (launched in Nov 2009; [ViiV](https://viivhealthcare.com/)), an HIV-focused joint venture of GSK and Pfizer. In this independent and virtual R&amp;D organization, he influenced the evolving discovery and development strategy
-within ViiV and its key discovery partners that led to a change in portfolio direction, identified and initiated public-private partnerships with PENTA Foundation and the French ANRS, defined and led the R&amp;D effort to alleviate a post-marketing commitment for a companion diagnostic, and co-designed the internal discovery and early clinical development processes new to ViiV following acquisition of the Bristol Myers Squibb HIV drug discovery unit. He has also worked closely with medical affairs and commercial/marketing organizations on
-global, regional, and local market projects/campaigns associated with maraviroc and the dolutegravir-based portfolio at ViiV and adalimumab and risankizumab at AbbVie.
-
-Jim knows from firsthand experience the components necessary to strategically integrate the scientific, clinical, regulatory, medical affairs, and commercial work streams to bring forward relevant medicines that address unmet patient needs. He understands what is essential for successful public-private pharma partnerships with biotech and/or academia as well as viable business development opportunities. More recently, he is also a co-inventor on a small molecule discovery program with Clear Creek Bio that advanced to a research collaboration with Pfizer [CCB-PFE Link](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-clear-creek-bio-collaborate-research-program). Jim brings this breadth of experience to advance innovative approaches for R&amp;D.
+High Point University, Department of Biology (2022-2023)
+<br>
+Duke University Medical Center, Department of Immunology (2000-2023)
+<hr>
+**EXECUTIVE PROFILE**
+Innovative Ph.D. scientist, R&D executive, and NC State I-Corps graduate with extensive experience across major pharmaceuticals (GSK, ViiV Healthcare, AbbVie), biotech startups, and academic research institutions. A proven collaborative leader who drives institutional value by leveraging decades of experience "on the other side of the table" managing corporate R&D lifecycles, public-private research collaborations, and commercial portfolio prioritization. Experienced in bridging institutional and corporate objectives by establishing, securing funding for, and leading multi-million-dollar international research consortia (e.g., ViiV-PENTA EPIICAL, ViiV-Radboud University). Actively mentors academic investigator-derived startup assets (NC State ORC, Duke New Ventures) to maximize commercial licensing readiness. Highly published innovator (Nature Reviews Drug Discovery, Journal of Virology) with a deep technical foundation in virology, immunology, and regulated biomanufacturing, anchored by early career leadership in the food manufacturing industry. Uniquely positioned to leverage an extensive industry network to augment existing and build new public-private partnerships.
+<hr>
+**CORE EXPERTISE**
+* <b>Corporate R&D Strategy & BD Due Diligence:</b> Brings a deep understanding of corporate R&D lifecycles, research collaborations, commercial business development, and portfolio prioritization, based on decades of experience in biotech and pharma. Defines and integrates Target Product Profiles (TPPs) across the R&D process. Enables alignment of faculty research with corporate investment criteria.
+* <b>Public-Private Research Alliances:</b> Brings expertise in establishing, securing funding for, and leading multi-million-dollar international research consortia (e.g., ViiV-PENTA EPIICAL, ViiV-Radboud University) to bridge institutional and corporate objectives.
+* <b>Tech Transfer & IP Evaluation:</b> Actively de-risks and mentors academic investigator-derived startup assets to secure public/private funding and maximize readiness for commercial licensing negotiations. Serves as a trusted guide for innovation hubs (NC State ORC, Duke New Ventures, SmartHealth Catalyzer).
+* <b>Infectious Disease & Biosecurity:</b> Deep technical expertise and regulatory foundation in virology, immunology, host-pathogen interaction, and companion diagnostics. Leverages extensive experience navigating human health R&D ecosystems - across academia, research institutes, biotechs and pharma – also applicable to advancing high-impact solutions in animal health. Offers informed perspectives on the use of preclinical in vivo models of animal or human diseases.
+* <b>Regulated Biomanufacturing & Quality Control:</b> Application of cGMP scaling, process engineering, manufacturing systems, and quality control to ensure compliance with and navigation of complex FDA/global regulatory pathways.
+* <b>Cross-Stakeholder Governance:</b> Experienced in leading complex, global matrix teams that may include diverse external partners. Effective at facilitating seamless communication between corporate executives, academic faculty, and government regulators.
 
 **Mountaineer Bio has experience supporting innovative biotech’s, academic
 institutions, catalyzers, and non-profit multi-industry entities such as**
 
+* INTREPID Alliance
+* International Pandemic Preparedness Secretariat (IPPS)
 * BioCryst Pharmaceuticals
 * Biohaven Labs (formerly Kleo Pharmaceuticals)
 * Clear Creek Bio
 * Duke University Office of Translation and Commercialization
-* INTREPID Alliance for pandemic preparedness
 * Kriya Therapeutics Inc
 * NC State University Office of Research Commercialization
 * SmartHealth Catalyzer
