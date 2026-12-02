@@ -12,7 +12,7 @@ body{
     background-size: cover;
     background-position: center 45%;
     background-repeat: no-repeat;
-    border-top: 0.5em solid black;
+    border-top: 0.5em solid #222;
     border-bottom: 1px solid black;
 
     img {
@@ -40,6 +40,7 @@ body{
     color: #ea7600;
     color: #222;
     color: #287AB8;
+    color: #287ab89e;
 }
 
 a{
@@ -90,8 +91,6 @@ img.bio{
 
 .btn.current{
     color: #222;
-    //background-image: linear-gradient(120deg, #dcdcdc, #f3f3f3 );
-    border-color: rgba(0,0,0, 1);
     font-weight:bold;
-    background-image: linear-gradient(320deg, #b9d4e8, #fff );
+    background-image: linear-gradient(78deg, #b9d4e8, #fff );
 }
