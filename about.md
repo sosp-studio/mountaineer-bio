@@ -4,7 +4,7 @@ layout: default
 
 [Home](index.html){: .btn}
 [About](about.html){: .btn.current}
-<!-- [Services](services.html){: .btn} -->
+[Publications](publications.html){: .btn}
 [Contact](contact.html){: .btn}
 
 ## About
