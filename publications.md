@@ -2,17 +2,6 @@
 layout: default 
 ---
 
-<style>
-li p{text-align:left !important;}
-#heady {
-    background-image: linear-gradient(rgba(195, 220, 240, 0.90), rgba(195, 220, 240, 0.78)), url(assets/images/mnt-2.jpg);
-    background-size: cover;
-    background-position: center 45%;
-    background-repeat: no-repeat;
-    border-top: 0.5em solid #222;
-}
-</style>
-
 [Home](index.html){: .btn}
 [About](about.html){: .btn}
 [Publications](publications.html){: .btn.current}
@@ -45,4 +34,16 @@ A full listing of peer-reviewed journal articles (Total N=45) is available on re
 * <b>WO2023064493A1 –</b> Compounds and Methods for Treating Coronaviruses (April 2023)
 * <b>WO2023043830A1 –</b> Combination Therapies to Treat Viral Infections (March 2023)
 * <b>WO2022226312A1 –</b> Combination Nucleotide Pool Depletion for Treatment of Viral Infections and Cancers (October 2022)
+
+<style>
+li p{text-align:left !important;}
+#heady {
+    background-image: linear-gradient(rgba(195, 220, 240, 0.90), rgba(195, 220, 240, 0.78)), url(assets/images/mnt-2.jpg);
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    border-top: 0.5em solid #222;
+}
+</style>
+
 
