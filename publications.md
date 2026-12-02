@@ -9,7 +9,7 @@ layout: default
 
 ## Publications 
 
-**SELECTED RECENT PUBLICATIONS**
+### Selected Recent Publications 
 
 * <b>Demarest, J. F.</b>, Draghia-Akli, R., Cihlar, T., Bradley, K., Young, J. A. T., Chandra, R., ... & Pottage, J. C., Jr.; INTREPID Alliance. (2025). Antiviral target compound profile for pandemic preparedness. <i>Nature Reviews Drug Discovery</i>, 24, 151-152. https://doi.org/10.1038/s41573-024-01102-3 
 
@@ -28,7 +28,8 @@ layout: default
 <br>
 A full listing of peer-reviewed journal articles (Total N=45) is available on request.
 <br>
-**INTELLECTUAL PROPERTY**
+<hr>
+### Intellectual Property 
 <br>
 * <b>WO2023064493A1 –</b> Compounds and Methods for Treating Coronaviruses (April 2023)
 * <b>WO2023043830A1 –</b> Combination Therapies to Treat Viral Infections (March 2023)
