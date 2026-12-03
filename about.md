@@ -11,7 +11,7 @@ layout: default
 
 Mountaineer Bio is an independent consulting firm founded by Jim Demarest, PhD, providing specialist services in the pharmaceutical R&D sector.
 
-![jim demarest](assets/images/jim-demarest.jpg){: .bio}
+![jim demarest](assets/images/jim_demarest-profile.jpg){: .bio}
 <br>
 Jim Demarest, PhD
 
